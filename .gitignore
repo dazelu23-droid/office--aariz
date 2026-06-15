@@ -1,0 +1,21 @@
+# Portable Git tooling (local only)
+tools/
+
+# Downloaded skill bundle (install via install-nature-skills.ps1)
+nature-skills-main/
+nature-skills.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Optional large generated outputs (keep scripts + figures)
+# Uncomment to exclude binaries from repo:
+# *.pptx
+# *.docx
